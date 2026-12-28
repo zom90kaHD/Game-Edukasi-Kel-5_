@@ -1,0 +1,41 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Kelompok6" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">#8B0000</item>
+        <item name="android:fontFamily">@font/poppins</item>
+    </style>
+
+    <style name="Theme.Kelompok6" parent="Base.Theme.Kelompok6" />
+
+    <!-- Logo RANCAK: Poppins ExtraBold -->
+    <style name="TextAppearance.Rancak.Logo" parent="">
+        <item name="android:fontFamily">@font/poppins_extrabold</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Judul Halaman: Poppins Bold -->
+    <style name="TextAppearance.Rancak.Title" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">@font/poppins_bold</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Tombol & Pertanyaan Kuis: Poppins SemiBold -->
+    <style name="TextAppearance.Rancak.SemiBold" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+    </style>
+
+    <!-- Keterangan kecil: Poppins Light -->
+    <style name="TextAppearance.Rancak.Small" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:fontFamily">@font/poppins_light</item>
+    </style>
+
+    <!-- Style untuk BottomSheet Playlist agar melengkung di atas -->
+    <style name="BottomSheetDialogTheme" parent="Theme.Design.Light.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/BottomSheetStyle</item>
+    </style>
+
+    <style name="BottomSheetStyle" parent="Widget.Design.BottomSheet.Modal">
+        <item name="android:background">@android:color/transparent</item>
+    </style>
+</resources>

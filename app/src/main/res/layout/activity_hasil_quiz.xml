@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF8EE">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <ImageView
+            android:layout_width="180dp"
+            android:layout_height="180dp"
+            android:layout_marginTop="20dp"
+            android:src="@drawable/karakter" />
+
+        <TextView
+            style="@style/TextAppearance.Rancak.Logo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="SELAMAT!"
+            android:textColor="#8B0000"
+            android:textSize="32sp" />
+
+        <TextView
+            style="@style/TextAppearance.Rancak.Small"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kamu telah menyelesaikan kuis"
+            android:textColor="#666666"
+            android:textSize="16sp" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="8dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    style="@style/TextAppearance.Rancak.Small"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="⭐ SKOR KUIS"
+                    android:textColor="#666666"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/tvSkor"
+                    style="@style/TextAppearance.Rancak.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="100"
+                    android:textColor="#D4A017"
+                    android:textSize="44sp" />
+
+                <TextView
+                    android:id="@+id/tvTotalSkorInfo"
+                    style="@style/TextAppearance.Rancak.Small"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Pemain: Pemain 1 | Total Skor: 100"
+                    android:textColor="#4A0E17"
+                    android:textSize="13sp" />
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <Button
+            android:id="@+id/btnPembahasan"
+            style="@style/TextAppearance.Rancak.SemiBold"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="@color/primary"
+            android:text="LIHAT PEMBAHASAN"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            app:cornerRadius="15dp" />
+
+        <Button
+            android:id="@+id/btnLeaderboard"
+            style="@style/TextAppearance.Rancak.SemiBold"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#4A0E17"
+            android:text="LIHAT LEADERBOARD"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            app:cornerRadius="15dp" />
+
+        <Button
+            android:id="@+id/btnMainLagi"
+            style="@style/TextAppearance.Rancak.SemiBold"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#8B0000"
+            android:text="MAIN LAGI"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            app:cornerRadius="15dp" />
+
+        <Button
+            android:id="@+id/btnKembaliMenu"
+            style="@style/TextAppearance.Rancak.SemiBold"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="20dp"
+            android:backgroundTint="#D4A017"
+            android:text="MENU UTAMA"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            app:cornerRadius="15dp" />
+
+    </LinearLayout>
+
+</ScrollView>

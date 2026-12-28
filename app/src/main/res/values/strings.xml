@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">RANCAK</string>
+    <string name="playlist_title">Playlist Budaya</string>
+    <string name="label_volume">Volume</string>
+    <string name="btn_mute_text">Matikan Musik</string>
+    <string name="desc_shuffle">Acak Lagu</string>
+    <string name="desc_volume_low">Volume Rendah</string>
+    <string name="desc_volume_high">Volume Tinggi</string>
+</resources>

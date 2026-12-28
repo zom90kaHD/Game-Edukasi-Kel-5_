@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#550000"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <ImageView
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:src="@drawable/rumah_gadang"
+        android:scaleType="fitCenter" />
+
+    <TextView
+        style="@style/TextAppearance.Rancak.Logo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="RANCAK"
+        android:textColor="#FFD700"
+        android:textSize="46sp"
+        android:layout_marginTop="16dp" />
+
+    <TextView
+        style="@style/TextAppearance.Rancak.Title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Belajar &amp; Bermain\nBudaya Minangkabau"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:gravity="center"
+        android:layout_marginTop="8dp" />
+
+    <TextView
+        style="@style/TextAppearance.Rancak.Small"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Melestarikan Budaya Melalui Teknologi"
+        android:textColor="#DDDDDD"
+        android:textSize="14sp"
+        android:layout_marginTop="12dp" />
+
+    <ProgressBar
+        android:layout_width="220dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:indeterminateTint="#FFD700" />
+
+    <TextView
+        style="@style/TextAppearance.Rancak.Small"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Memuat..."
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:layout_marginTop="12dp" />
+
+    <TextView
+        style="@style/TextAppearance.Rancak.Small"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="Kelompok 6"
+        android:textColor="#CCCCCC"
+        android:textSize="16sp" />
+
+</LinearLayout>
